@@ -1,0 +1,152 @@
+/* FONTS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Open Sans", sans-serif;
+    background: #ffffff;
+    color: #2b2b2b;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+    font-family: "Poppins", sans-serif;
+}
+
+/* CONTAINER */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* NAV */
+.header {
+    padding: 20px 0;
+    background: #ffffff;
+    border-bottom: 1px solid #eee;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #2b2b2b;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.nav a:hover {
+    color: #377e3f;
+}
+
+/* BUTTON STYLE */
+.btn-yellow {
+    background: #ecc81d;
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+
+.btn-yellow:hover {
+    background: #dfb717;
+}
+
+/* HERO */
+.hero {
+    padding: 60px 0;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-img {
+    max-width: 420px;
+    border-radius: 10px;
+}
+
+.hero-text {
+    font-size: 18px;
+    max-width: 500px;
+}
+
+/* ABOUT */
+.about {
+    padding: 60px 0;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.card {
+    flex: 1;
+    padding: 20px;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    background: #f9f9f9;
+}
+
+/* SFEER */
+.sfeer {
+    padding: 60px 0;
+}
+
+.sfeer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.sfeer-grid img {
+    width: 100%;
+    border-radius: 10px;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    background: #f3f3f3;
+}
+
+/* RESPONSIVENESS */
+@media (max-width: 900px) {
+    .hero-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    .sfeer-grid {
+        grid-template-columns: 1fr;
+    }
+}
